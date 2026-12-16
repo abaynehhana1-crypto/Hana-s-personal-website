@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <h2>HANA.</h2>
+
+        <div class="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+             <a href="gallery.html">Gallery</a>
+            <a href="interests.html">Interests</a>
+             <a href="skills.html">Skills</a>
+            <a href="contact.html">Contact</a>
+            <button id="modeBtn">🌙 Dark Mode</button>
+        </div>
+
+        
+
+    </header>
+
+
+    <section class="contact-intro">
+
+        <h1>Let's Get in Touch! 💌</h1>
+
+        <p>
+            Have a question or want to say hello?
+            I would love to hear from you!
+        </p>
+
+    </section>
+
+
+
+    <section class="contact-container">
+
+        <div class="contact-info">
+
+            <h2>Contact Information</h2>
+
+            <p>📧 Email: <a href="mailto:abaynehhana1@gmail.com">📧 Email: </a></p>
+            <p ><a href="https://www.github.com/abaynehhana1-crypto">GitHub link</a></p>
+
+            <p>📍 Location: Bahir Dar, Ethiopia</p>
+
+            <p>💻 Website: My Personal Website</p>
+
+            <p>
+                Feel free to contact me.
+                I am always happy to connect
+                with new people!
+            </p>
+
+        </div>
+
+        <div class="form-container">
+
+            <h2>Send Me a Message</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name</label>
+
+                <input type="text" id="name"
+                placeholder="Enter your name" required>
+
+
+                <label for="email">Email Address</label>
+
+                <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+
+                <label for="reason">Reason for Contact</label>
+
+                <select id="reason" required>
+
+                    <option value="">Choose a reason</option>
+
+                    <option>General Question</option>
+
+                    <option>Sharing Ideas</option>
+
+                    <option>Friendship</option>
+
+                    <option>Other</option>
+
+                </select>
+
+
+                <label>Preferred Response</label>
+
+                <div class="radio-group">
+
+                    <input type="radio" name="response"
+                    value="Email" required> Email
+
+                    <input type="radio" name="response"
+                    value="Phone"> Phone
+
+                </div>
+
+
+                <label for="message">Your Message</label>
+
+                <textarea id="message"
+                placeholder="Write your message..."
+                maxlength="300" required></textarea>
+
+                <p id="characterCount">0 / 300 characters</p>
+
+
+                <div class="checkbox-group">
+
+                    <input type="checkbox" id="agreement" required>
+
+                    <label for="agreement">
+                        I agree to submit this information.
+                    </label>
+
+                </div>
+
+
+                <div class="button-group">
+
+                    <button type="submit">Send Message</button>
+
+                    <button type="reset">Clear Form</button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+    
+    <footer class="footer">
+
+        <p>© 2026 Hana | My Personal Website ❤️</p>
+
+    </footer>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    window.location.href = "success.html";
+
+
+
+});
+
+</script>
+    
+
+</body>
+
+</html>
