@@ -62,3 +62,57 @@ modeBtn.addEventListener("click", function() {
     }
 
 });
+let contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", function(e) {
+
+        e.preventDefault();
+
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let reason = document.getElementById("reason").value;
+        let message = document.getElementById("message").value.trim();
+        let agreement = document.getElementById("agreement").checked;
+
+        let response = document.querySelector('input[name="response"]:checked');
+
+        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (name === "") {
+            alert("Please enter your name!");
+            return;
+        }
+
+        if (!emailPattern.test(email)) {
+            alert("Please enter a valid email address!");
+            return;
+        }
+
+        if (reason === "") {
+            alert("Please select a reason for contact!");
+            return;
+        }
+
+        if (!response) {
+            alert("Please select your preferred response!");
+            return;
+        }
+
+        if (message === "") {
+            alert("Please write your message!");
+            return;
+        }
+
+        if (!agreement) {
+            alert("Please agree before submitting!");
+            return;
+        }
+
+        alert("Your message has been submitted successfully! ❤️");
+
+        window.location.href = "success.html";
+
+    });
+}
